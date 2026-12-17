@@ -1,0 +1,8 @@
+.g-root .yfm:not(.yfm_only-light) {
+    --yfm-color-term-dfn-background: var(--g-color-base-float);
+    --yfm-color-table: var(--g-color-text-primary);
+    --yfm-color-table-border: var(--g-color-line-generic);
+    --yfm-color-table-background: var(--g-color-base-background);
+    --yfm-color-table-head-background: var(--g-color-base-generic);
+    --yfm-color-table-stripe-row-background: var(--g-color-base-generic);
+}
