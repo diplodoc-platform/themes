@@ -19,3 +19,25 @@ To use it, just import one of the theme files and use the mixin.
 
 //your styles
 ```
+
+### Code highlighting
+
+Opt into the Docs Viewer palette by including the color mixins on the corresponding Gravity UI
+theme roots. The highlighting rules below scope the colors to the WYSIWYG editor in light
+and dark mode.
+
+```scss
+@use '@diplodoc/themes/lib/gravity/highlight';
+
+.g-root_theme_light {
+    @include highlight.gravity-code-highlight-light();
+}
+
+.g-root_theme_dark {
+    @include highlight.gravity-code-highlight-dark();
+}
+
+.g-root:is(.g-root_theme_light, .g-root_theme_dark) .g-md-editor.yfm {
+    @include highlight.gravity-code-highlight();
+}
+```
