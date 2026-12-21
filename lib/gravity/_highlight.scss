@@ -1,0 +1,91 @@
+@mixin gravity-code-highlight-light {
+    --hljs-color-comment: #a0a1a7;
+    --hljs-color-keyword: #af00db;
+    --hljs-color-section: #e45649;
+    --hljs-color-literal: #0184bb;
+    --hljs-color-string: #50a14f;
+    --hljs-color-built_in: #c18401;
+    --hljs-color-variable: #986801;
+    --hljs-color-title: #4078f2;
+}
+
+@mixin gravity-code-highlight-dark {
+    --hljs-color-comment: #9ca3b0;
+    --hljs-color-keyword: #c678dd;
+    --hljs-color-section: #e06c75;
+    --hljs-color-literal: #56b6c2;
+    --hljs-color-string: #98c379;
+    --hljs-color-built_in: #e6c07b;
+    --hljs-color-variable: #d19a66;
+    --hljs-color-title: #61aeee;
+}
+
+@mixin gravity-code-highlight {
+    .hljs,
+    .hljs-code,
+    .hljs-template-tag {
+        color: inherit;
+    }
+
+    .hljs-comment,
+    .hljs-quote {
+        color: var(--hljs-color-comment);
+    }
+
+    .hljs-doctag,
+    .hljs-keyword,
+    .hljs-formula {
+        color: var(--hljs-color-keyword);
+    }
+
+    .hljs-section,
+    .hljs-name,
+    .hljs-selector-tag,
+    .hljs-deletion,
+    .hljs-subst {
+        color: var(--hljs-color-section);
+    }
+
+    .hljs-literal {
+        color: var(--hljs-color-literal);
+    }
+
+    .hljs-string,
+    .hljs-regexp,
+    .hljs-addition,
+    .hljs-attribute,
+    .hljs-meta-string {
+        color: var(--hljs-color-string);
+    }
+
+    .hljs-built_in,
+    .hljs-class .hljs-title,
+    .hljs-class.hljs-title {
+        color: var(--hljs-color-built_in);
+    }
+
+    .hljs-attr,
+    .hljs-variable,
+    .hljs-template-variable,
+    .hljs-type,
+    .hljs-selector-class,
+    .hljs-selector-attr,
+    .hljs-selector-pseudo,
+    .hljs-number {
+        color: var(--hljs-color-variable);
+    }
+
+    .hljs-symbol,
+    .hljs-bullet,
+    .hljs-link,
+    .hljs-meta,
+    .hljs-selector-id,
+    .hljs-title {
+        color: var(--hljs-color-title);
+    }
+
+    // The WYSIWYG editor can put both scopes on the same span.
+    .hljs-string.hljs-subst {
+        color: var(--hljs-color-section);
+    }
+}
